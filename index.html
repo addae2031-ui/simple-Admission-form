@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UCC Sandwich Students – Online Admission Form</title>
+
+  <style>
+    body{
+      font-family: 'Times New Roman', Times, serif, sans-serif;
+      background: linear-gradient(#003d80, #ffffff);
+      margin:05;
+      padding:05;
+      color:#002b5c;
+    }
+    .container{
+      width: 100%;
+      max-width: 700px;
+      margin: 50px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      border: 3px solid #003d80;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    img{
+      width: 50px;
+    }
+    h1{
+      font-size: 40px;
+      margin: 7px 0 0;
+      color: #b60000;
+      font-weight: bold;
+    }
+    h2{
+      font-size: 15px;
+      color: #003d80;
+      margin-top: 9;
+    }
+    label{
+      font-size: 14px;
+      font-weight: bold;
+      display:block;
+      margin-top:10px;
+      color:#002b5c;
+    }
+    input, select{
+      width:100%;
+      padding:9px;
+      margin-top:5px;
+      border:2px solid #003d80;
+      border-radius:5px;
+      font-size:14px;
+      background:#f0f6ff;
+      color:#002b5c;
+    }
+    .options{
+      margin-top:5px;
+      color:#002b5c;
+    }
+    .buttons{
+      margin-top:20px;
+      display:flex;
+      gap:10px;
+    }
+    button{
+      flex:1;
+      padding:12px;
+      border:none;
+      font-size:14px;
+      border-radius:5px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+    .submit{ background:#b60000; color:white; }
+    .search{ background:#003d80; color:white; }
+    .reset{ background:#ffcccc; color:#b60000; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+<img src="/image/ucc logo.jpg" alt="/image/ucc logo.jpg">
+    <h1>UCC Sandwich Students</h1>
+    <h2>Online Admission Form</h2>
+
+    <form>
+      <label>Student ID</label>
+      <input type="text" required>
+
+      <label>Surname</label>
+      <input type="text" required>
+
+      <label>First Name</label>
+      <input type="text" required>
+
+      <label>Other Names</label>
+      <input type="text">
+
+      <label>Gender</label>
+      <div class="options">
+        <input type="radio" name="gender" value="Male"> Male
+        <br>
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+
+      <label>Programme</label>
+      <div class="options">
+        <input type="checkbox" value="BEd"> BEd<br>
+        <input type="checkbox" value="PGDE"> PGDE<br>
+        <input type="checkbox" value="MEd"> MEd<br>
+        <input type="checkbox" value="DipEd"> DipEd
+      </div>
+
+      <label>Centre</label>
+      <select required>
+        <option value="">Select centre</option>
+        <option>Kumasi</option>
+        <option>Cape Coast</option>
+        <option>Accra</option>
+        <option>HO</option>
+        <option>Bono</option>
+
+      </select>
+
+      <label>Telephone</label>
+      <input type="tel" required>
+
+      <label>Email</label>
+      <input type="email" required>
+
+      <div class="buttons">
+        <button class="submit" type="submit">Submit</button>
+        <button class="search" type="button">Search</button>
+        <button class="reset" type="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
